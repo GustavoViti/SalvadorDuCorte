@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar | Salvador Du Corte</title>
+</head>
+<body>
+  <h1>Agendar</h1>
+
+  <div id="serviceInfo"></div>
+
+  <label>Escolha a data:</label><br/>
+  <input id="date" type="date" /><br/><br/>
+
+  <div id="times"></div>
+
+  <hr/>
+
+  <h3>Seus dados</h3>
+  <label>Nome</label><br/>
+  <input id="clientName" type="text" placeholder="Seu nome" /><br/><br/>
+
+  <label>WhatsApp (com DDD)</label><br/>
+  <input id="clientPhone" type="tel" placeholder="ex: 19999999999" /><br/><br/>
+
+  <button id="confirmBtn" disabled>Confirmar agendamento</button>
+
+  <p id="status"></p>
+
+  <script type="module" src="js/pages/public-agendar.js"></script>
+</body>
+</html>
